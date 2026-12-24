@@ -1,0 +1,38 @@
+259 
+ 
+CHAPTER - 23 
+Important Contact Numbers and provision oflink to detailed 
+information 
+ The important telephone numbers of District Collector and other District, 
+Taluk, Panchayat Union Level, Officers responsible for first response, sea rch and 
+rescue operations, shelter management etc., have been given in Annexure-12. 
+ The detailed contact numbers have been listed in the following link. 
+ http://www.erode.tn.nic.in/phone.htm 
+ 
+CHAPTER - 24 
+Indian Disaster Resource Network (IDRN)  
+Indian Disaster Resource Network (IDRN) Is a web based information system 
+for managing the inventory of the equipment , human resources and critical supplies 
+for emergency response in the entries. This database is to enable assessment of the 
+level of prepa redness for specific disaster related vulnerabilities. It is a nationwide 
+District level resource Database. The designated user of each District of State has 
+been give unique user name and password through which they can perform data 
+entry. data uploading on IDRN for resources available in their District. The IDRN 
+network will enable quick access to resources to minimize response time in 
+emergencies. 
+CHAPTER - 25 
+Tamil Nadu System for Multi-Hazard Potential Impact 
+Assessment and Emergency Response Tracking (TN-SMART) 
+The Government of Tamil Nadu will put in place a System for Multi -Hazard 
+Potential Impact Assessment and Emergency Response Tracking (SMART). The 
+TNSMART is being developed in collaboration with the Regional Integrated Multi -
+Hazard Early Warning  System for Africa and Asia (RIMES) an Inter -Governmental 
+Organization registered with the United Nations based in Bangkok. This system will 
+be integrated with the other systems being developed with the help of GIS 
+technology. TNSMART will offer following services to strengthen risk governance. 
+A dynamic risk assessment system to assess the potential impacts of the 
+weather forecast issued by India Meteorology Department. 
+An ensemble forecasting platform comprising of forecast products from 
+various global and regional center for reference purposes. 
+A robust verification mechanism  (meta -analysis) platform to critically 
+evaluate the performance of all the forecast products and forecast based impact 

@@ -1,0 +1,20 @@
+{
+  "project": "WATERJUSTICE",
+  "version": "0.3.0",
+  "scope": "Tamil Nadu Erode government-documented CWSS coverage groups + CWC-derived hydrological forecasting + scenario optimisation",
+  "fabricated_observations": false,
+  "fabricated_community_population": false,
+  "named_community_registry": true,
+  "registry_level": "scheme coverage groups / panchayat-level descriptions; not complete habitation roster",
+  "design_capacity_used_as_allocatable_supply": false,
+  "calendar_gap_preservation": true,
+  "forecast_baselines": [
+    "persistence_lag_1",
+    "seasonal_naive_lag_7"
+  ],
+  "optional_integrations": [
+    "MCP",
+    "LangGraph"
+  ],
+  "raw_cwc_dataset_bundled": false
+}

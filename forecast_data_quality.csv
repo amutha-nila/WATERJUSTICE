@@ -1,0 +1,7 @@
+station_code,station_name,variable,datatype_code,unit,source_rows,valid_observations,minimum_required,source_period,status,reason
+0024-SRDCWC,Mettur Reservoir,water_level,HHS,m,3324,3322,3000,"[""2016-09-01"", ""2026-10-26""]",passed,quality checks passed
+0024-SRDCWC,Mettur Reservoir,rainfall,MPS,mm,3399,3398,3000,"[""2016-06-04"", ""2026-10-26""]",passed,quality checks passed
+0025-SRDCWC,Bhavani Sagar Dam,water_level,HHS,m,3551,3550,3000,"[""2016-06-01"", ""2026-10-27""]",passed,quality checks passed
+0025-SRDCWC,Bhavani Sagar Dam,rainfall,MPS,mm,3387,3386,3000,"[""2016-06-04"", ""2026-10-26""]",passed,quality checks passed
+011-SRDCBE,KODUMUDI,water_level,HHS,m,4013,4013,3000,"[""1971-06-01"", ""2026-10-27""]",passed,quality checks passed
+011-SRDCBE,KODUMUDI,rainfall,MPS,mm,18292,18292,3000,"[""1976-04-23"", ""2026-10-27""]",passed,quality checks passed

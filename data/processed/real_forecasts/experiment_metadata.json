@@ -1,0 +1,284 @@
+[
+  {
+    "station_code": "0024-SRDCWC",
+    "station_name": "Mettur Reservoir",
+    "datatype_code": "HHS",
+    "variable": "water_level",
+    "unit": "m",
+    "source_period": [
+      "2016-09-01",
+      "2026-10-26"
+    ],
+    "valid_observation_count": 3322,
+    "train_period": [
+      "2016-10-08",
+      "2023-02-17"
+    ],
+    "validation_period": [
+      "2023-02-18",
+      "2024-09-26"
+    ],
+    "test_period": [
+      "2024-09-27",
+      "2026-10-26"
+    ],
+    "split_method": "chronological supervised-row 60/20/20",
+    "minimum_valid_observations": 3000,
+    "model": "RandomForestRegressor",
+    "model_parameters": {
+      "n_estimators": 150,
+      "random_state": 42,
+      "min_samples_leaf": 2,
+      "n_jobs": -1
+    },
+    "random_seed": 42,
+    "features": [
+      "lag_1",
+      "lag_2",
+      "lag_3",
+      "lag_7",
+      "lag_14",
+      "lag_30",
+      "rolling_mean_7",
+      "rolling_std_7",
+      "dayofweek",
+      "month",
+      "dayofyear"
+    ]
+  },
+  {
+    "station_code": "0024-SRDCWC",
+    "station_name": "Mettur Reservoir",
+    "datatype_code": "MPS",
+    "variable": "rainfall",
+    "unit": "mm",
+    "source_period": [
+      "2016-06-04",
+      "2026-10-26"
+    ],
+    "valid_observation_count": 3398,
+    "train_period": [
+      "2016-07-04",
+      "2022-12-14"
+    ],
+    "validation_period": [
+      "2022-12-15",
+      "2024-10-15"
+    ],
+    "test_period": [
+      "2024-10-16",
+      "2026-10-26"
+    ],
+    "split_method": "chronological supervised-row 60/20/20",
+    "minimum_valid_observations": 3000,
+    "model": "RandomForestRegressor",
+    "model_parameters": {
+      "n_estimators": 150,
+      "random_state": 42,
+      "min_samples_leaf": 2,
+      "n_jobs": -1
+    },
+    "random_seed": 42,
+    "features": [
+      "lag_1",
+      "lag_2",
+      "lag_3",
+      "lag_7",
+      "lag_14",
+      "lag_30",
+      "rolling_mean_7",
+      "rolling_std_7",
+      "dayofweek",
+      "month",
+      "dayofyear"
+    ]
+  },
+  {
+    "station_code": "0025-SRDCWC",
+    "station_name": "Bhavani Sagar Dam",
+    "datatype_code": "HHS",
+    "variable": "water_level",
+    "unit": "m",
+    "source_period": [
+      "2016-06-01",
+      "2026-10-27"
+    ],
+    "valid_observation_count": 3550,
+    "train_period": [
+      "2016-07-01",
+      "2022-11-09"
+    ],
+    "validation_period": [
+      "2022-11-10",
+      "2024-08-03"
+    ],
+    "test_period": [
+      "2024-08-04",
+      "2026-10-27"
+    ],
+    "split_method": "chronological supervised-row 60/20/20",
+    "minimum_valid_observations": 3000,
+    "model": "RandomForestRegressor",
+    "model_parameters": {
+      "n_estimators": 150,
+      "random_state": 42,
+      "min_samples_leaf": 2,
+      "n_jobs": -1
+    },
+    "random_seed": 42,
+    "features": [
+      "lag_1",
+      "lag_2",
+      "lag_3",
+      "lag_7",
+      "lag_14",
+      "lag_30",
+      "rolling_mean_7",
+      "rolling_std_7",
+      "dayofweek",
+      "month",
+      "dayofyear"
+    ]
+  },
+  {
+    "station_code": "0025-SRDCWC",
+    "station_name": "Bhavani Sagar Dam",
+    "datatype_code": "MPS",
+    "variable": "rainfall",
+    "unit": "mm",
+    "source_period": [
+      "2016-06-04",
+      "2026-10-26"
+    ],
+    "valid_observation_count": 3386,
+    "train_period": [
+      "2016-07-04",
+      "2022-12-20"
+    ],
+    "validation_period": [
+      "2022-12-21",
+      "2024-10-19"
+    ],
+    "test_period": [
+      "2024-10-20",
+      "2026-10-26"
+    ],
+    "split_method": "chronological supervised-row 60/20/20",
+    "minimum_valid_observations": 3000,
+    "model": "RandomForestRegressor",
+    "model_parameters": {
+      "n_estimators": 150,
+      "random_state": 42,
+      "min_samples_leaf": 2,
+      "n_jobs": -1
+    },
+    "random_seed": 42,
+    "features": [
+      "lag_1",
+      "lag_2",
+      "lag_3",
+      "lag_7",
+      "lag_14",
+      "lag_30",
+      "rolling_mean_7",
+      "rolling_std_7",
+      "dayofweek",
+      "month",
+      "dayofyear"
+    ]
+  },
+  {
+    "station_code": "011-SRDCBE",
+    "station_name": "KODUMUDI",
+    "datatype_code": "HHS",
+    "variable": "water_level",
+    "unit": "m",
+    "source_period": [
+      "1971-06-01",
+      "2026-10-27"
+    ],
+    "valid_observation_count": 4013,
+    "train_period": [
+      "2015-07-01",
+      "2022-07-06"
+    ],
+    "validation_period": [
+      "2022-07-07",
+      "2024-08-01"
+    ],
+    "test_period": [
+      "2024-08-02",
+      "2026-10-27"
+    ],
+    "split_method": "chronological supervised-row 60/20/20",
+    "minimum_valid_observations": 3000,
+    "model": "RandomForestRegressor",
+    "model_parameters": {
+      "n_estimators": 150,
+      "random_state": 42,
+      "min_samples_leaf": 2,
+      "n_jobs": -1
+    },
+    "random_seed": 42,
+    "features": [
+      "lag_1",
+      "lag_2",
+      "lag_3",
+      "lag_7",
+      "lag_14",
+      "lag_30",
+      "rolling_mean_7",
+      "rolling_std_7",
+      "dayofweek",
+      "month",
+      "dayofyear"
+    ]
+  },
+  {
+    "station_code": "011-SRDCBE",
+    "station_name": "KODUMUDI",
+    "datatype_code": "MPS",
+    "variable": "rainfall",
+    "unit": "mm",
+    "source_period": [
+      "1976-04-23",
+      "2026-10-27"
+    ],
+    "valid_observation_count": 18292,
+    "train_period": [
+      "1976-05-23",
+      "2005-10-28"
+    ],
+    "validation_period": [
+      "2005-10-29",
+      "2015-08-01"
+    ],
+    "test_period": [
+      "2015-08-02",
+      "2026-10-27"
+    ],
+    "split_method": "chronological supervised-row 60/20/20",
+    "minimum_valid_observations": 3000,
+    "model": "RandomForestRegressor",
+    "model_parameters": {
+      "n_estimators": 150,
+      "random_state": 42,
+      "min_samples_leaf": 2,
+      "n_jobs": -1
+    },
+    "random_seed": 42,
+    "features": [
+      "lag_1",
+      "lag_2",
+      "lag_3",
+      "lag_7",
+      "lag_14",
+      "lag_30",
+      "rolling_mean_7",
+      "rolling_std_7",
+      "dayofweek",
+      "month",
+      "dayofyear"
+    ]
+  }
+]

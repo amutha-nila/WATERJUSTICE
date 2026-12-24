@@ -1,0 +1,26 @@
+257 
+ 
+contract  
+10 
+Samathuvapuram - 
+Repair to Common 
+Infrastructure 
+through contract  
+13 0 77.17 0 
+11 IHHL 1185 794 142.2 95.28 
+12 SWM(Vehicle) 278 133 1067.24 468.95 
+13 Grey Water 
+Management 334 72 620.7 67.99 
+14 SCPAR PU OFFICE 1 0 395 92.39 
+15 SIDS 260 0 459.2 0 
+16 
+Special Scheme for 
+provision of Basic 
+amenities to ADI 
+Dravidar Habitations  
+20 0 215.94 0 
+17 MPLADS 85 5 720.9 38.44 
+18 MLACDS 288 48 1905.75 98.31 
+ 
+ 
+ 

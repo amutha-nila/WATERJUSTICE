@@ -1,0 +1,29 @@
+128 
+ 
+ 
+AN ASSESSMENT ON FLOOD WATERS  
+                           In addtion to the marking of vulnerable points and geotagging the 
+same, we have also noted the height of water reached corresponding to the outflow 
+levels in all the flood affected Taluk which will serve as reference points for future 
+evacuation process. 
+Date Water Level 
+(ft) 
+Storage 
+(mcft) 
+Inflow 
+(cusecs) 
+Outflow 
+(cusecs) 
+04.08.2022 120 93678 210000 210000 
+05.08.2022 120 93582 200000 210000 
+06.08.2022 120 93534 177000 180000 
+07.08.2022            120 93550 115000 110000 
+08.08.2022 120 93566 130000 130000 
+09.08.2022 120 93566 144000 145000 
+10.08.2022 120 93470 140000 145000 
+11.08.2022 120 93470 140000 140000 
+12.08.2022 120 93470 120000 120000 
+13.08.2022 120 93470 85000 85000 
+14.08.2022 120 93470 85000 85000 
+Erode Taluk  
+ 

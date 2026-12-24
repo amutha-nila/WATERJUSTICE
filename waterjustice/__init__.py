@@ -1,0 +1,2 @@
+"""WATERJUSTICE core package."""
+

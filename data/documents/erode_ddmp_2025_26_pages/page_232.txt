@@ -1,0 +1,58 @@
+227 
+ 
+8 Modakkurichi -- 1 16 3 -- -- 
+9 Hasanur -- 1 16 5 -- -- 
+10 Nambiyur -- 1 -- 16 4 -- -- 
+11 Thalavadi -- 1 -- 5 -- -- -- 
+12 Corporation,Erode -- 2 -- -- -- -- -- 
+13 AD Panchayath -- 5 -- -- --- -- -- 
+14 AD Town 
+Panchayath -- 41 -- -- -- -- -- 
+ TOTAL 5 62 144 170 65 1 2 
+ 
+IN BRIEF: 
+ Total boats available  - 5 
+ Total power saw  - 62 
+ Total life buoys  - 144 
+ Total life jackets  - 170 
+ Total ropes   - 65 
+ Generator    - 01 
+ Hydraulic Cutter  - 2 
+ 
+16.7. Vehicle and pump details in Fire and Rescue Service Station : 
+Erode Division : 
+S. 
+No 
+Divisional 
+office/station Type of vehicle Vehicle Regis. No 
+1 Divisional office Bolero Jeep TN01 G9221 
+2 Erode Water tender TN66 G1045   
+Water tender 
+(special vehicle) 
+TN66 G0612 
+  
+Water tender TN38 G0706   
+Water tender TN66 G0232   
+Bike TN01 G5627   
+Water Mist  TN 33 G0739   
+High Capacity 
+Portable Pump 
+Supajet 1300 range 1300 LPm 
+(New Zealand) Kohlier   
+Motor Cycle TN33 Go866   
+Water tender TN33 G9312   
+Emergency Rescue 
+Tender 
+TN01 G9381 
+3 Gobichettipalayam Water tender TN38 G0741 
+4 Sathiyamangalam Water tender TN38 G0825   
+Vadiya pump 9939874 
+5 Bhavani Water tender TN66 G0459 
+6 Kodumudi Water tender TN38 G0726 
+7 Anthiyur Water tender TN38 G0824 
+8 Perundurai Water tender TN66 G0965   
+Water mist  TN01 G8643 
+9 Hasanoor Water tender TN66 G0372 
+10 Modakkurichi Water tender TN66 G0414 
+11 Chennimalai Water tender TN66 G0945 
+12 Nambiyur Water tender TN66 G1095 

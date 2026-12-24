@@ -1,0 +1,50 @@
+309 
+ 
+Sathyamangalam Municipality 
+Gobichettipalayam Municipality 
+S.No Category Gobichettipalayam 
+Municipality 
+Vulnerable Area 
+Ward Location 
+1 Very High 0 0 0 
+2 High 0 0 0 
+3 Medium 13 Ward No.16 1) Perumal Samy Nagar 
+4 2) Sakthi Santhi Nagar 
+5 Ward No.17 3) Amman Nagar 
+6 4) Subbannan Street 
+7 5) Kabilar Street 
+8 Ward No.22 6) Sivashanmugam 
+Street 
+9 7) S.D.N. Colony 
+10 Ward No.25 8) Sleater house Street 
+11 9) Najappa Street 
+12 10) Venkadachalam 
+Pettai   
+13 Ward No.26 11) Saminathapuram 
+14 Ward No.27 12) Seethalakshmi 
+Puram 
+15 Ward No.30 13) Anna Nagar 
+16 Low 0 0 0 
+Total 13 - - 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+S.No Category Sathyamangalam 
+Municipality 
+Vulnerable Area 
+Ward Location 
+1 Very High 0 0 0 
+2 High 5 Ward No.19 1) Pillaiyar Kovil Street 
+3 2) Muniyappa Kovil Street 
+4 Ward No.21  3) Mathimarathurai Veethi 
+5 4) Mamarathurai Santhu 
+6 Ward No.26  5) Parisalthurai Street 
+7 Medium 0 0 0 
+8 Low 0 0 0 
+Total 5 - - 

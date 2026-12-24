@@ -1,0 +1,4 @@
+station_code,source_station_name,source_nearest_town,source_lat,source_lon,authority_register,searched_authority_url,state_metadata_available,match_status,match_basis,tamil_nadu_status
+0024-SRDCWC,Mettur Reservoir,Mettur,11.8,77.8,India-WRIS,https://indiawris.gov.in/wris/#/,no_stable_downloaded_state_register_found,unverified,source-name-and-coordinate-provisional-only,unverified
+0025-SRDCWC,Bhavani Sagar Dam,BhavaniSagar,11.47,77.1,India-WRIS,https://indiawris.gov.in/wris/#/,no_stable_downloaded_state_register_found,unverified,source-name-and-coordinate-provisional-only,unverified
+011-SRDCBE,KODUMUDI,erode,11.08,77.89,India-WRIS,https://indiawris.gov.in/wris/#/,no_stable_downloaded_state_register_found,unverified,source-name-and-coordinate-provisional-only,unverified

@@ -1,0 +1,83 @@
+191 
+ 
+School 
+83 Anthiyur Anthiyur 
+Anthiyur, Panchayat Union 
+School 
+84 Anthiyur Anthiyur East 
+Anthiyur East, Panchayat Union 
+School 
+85 Anthiyur Maickelpalayam 
+Maickelpalayam, Panchayat 
+Union School 
+86 Anthiyur Anthiyur west 
+Anthiyur west, Panchayat Union 
+School 
+87 Anthiyur Thavittupalayam 
+Thavittupalayam, Panchayat 
+Union School 
+88 Anthiyur Anthiyur Lakshmi Thirumana Mandapam 
+89 Anthiyur Anthiyur Aruljothi Thirumana Mandapam 
+90 Anthiyur Anthiyur M.J. Thirumana Mandapam 
+91 Anthiyur Patlur K.N.Muthusamy Mahal 
+92 Anthiyur Thavuttupalayam 
+Alagumuthu Thirumana 
+Mandapam 
+93 Anthiyur Anthiyur Viswakula Thirumana Mandapam 
+94 Anthiyur Thavuttupalayam 
+Dhanalakshmi Thirumana 
+Mandapam 
+95 Anthiyur Thavuttupalayam 
+Sangumahal Thirumana 
+Mandapm 
+ 
+ 
+Erode District -Additional Relief Shelters Details 
+S.No 
+Name of the 
+Taluk 
+Value of Vulnerable 
+Point Place of Shelter point 
+1 Erode 
+B.P.Agraharam, 
+B.S.Agraharam, 
+Mettunasuvam 
+Palayam 
+1. Ravi Mahal 
+2 Erode 2. Ranga Bavanam 
+3 Erode 3.Meenakshi Mahal 
+4 Erode 
+4.Thuluva vellalar Thirumana 
+Mahal 
+5 Erode 5.P.S.Kalyana Mahal 
+6 Erode 6.Saraswathi Mandapam 
+7 Kodumudi Kodumudi 
+1.Seetharaman Thirumana 
+Mandapam.  
+8 Kodumudi Kodumudi 
+ 2.Samuthaya Kudam 
+Kasipalayam 
+9 Nambiyur Nambiyur A, 
+1. Government Boys Higher 
+Secondary School, Nambiyur. 
+10 Nambiyur Nambiyur B, 
+2. Government Girls Higher 
+Secondary School, Nambiyur 
+11 Nambiyur Santhipalayam 
+3. Government Higher 
+Secondary School, Kettiseviyur 
+12 Anthiyur illipilli village 
+1. Sengunthar Mandapam, 
+Guruvareddiyur, Illipili village 
+13 Anthiyur athani village 
+2. J.P.M.Thirumana Mandapam, 
+Athani Village 
+14 Anthiyur athani village 
+3.S.M.P. Thirumana Mandapam, 
+Athani Village 
+15 Anthiyur brammadesam village 
+4.Shanmugam Mahal, 
+Brammadesam Village 
+16 Anthiyur kannapalli village 
+5.Sri Agni Mariyamman Govil 
+Magal Kannapalli 

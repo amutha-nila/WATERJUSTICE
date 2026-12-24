@@ -1,0 +1,22 @@
+260 
+ 
+scenarios, a “real -time system of evaluating the pred ictions with reference to the 
+actual situations”. 
+TN SMART initiative is in line with World Meteorological Organization’s Global 
+Frame work for Climate Services, i.e. development and application of climate 
+services to assist decision-making for addressing climate-related risks. 
+Risk assessment and impact assessment components are driven by the 
+forecast and site -specific thresholds derived from the historical record so extreme 
+events and hazards. The tool would capture the risk and the corresponding potential 
+impact. NDEM (National Database for Emergency Management) developed by the 
+National Remote Sensing Center (NRSC) which has inbuilt national level GIS datasets 
+will be integrated with State Data Base for Emergency Management (SDEM) & TN-
+SMART. The TN -SMART will assist in Forecast and Analysis, Risk mapping and 
+assessment, also act as a data management system for managing and processing 
+weather, disaster risks and emergency response resources data for use during the 
+different phase so disasters. 
+ 
+ 
+ 
+ 
+ 

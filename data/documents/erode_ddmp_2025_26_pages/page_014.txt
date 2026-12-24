@@ -1,0 +1,50 @@
+9 
+ 
+ 
+Rainfall data for the year 2023- 2024 Season wise with bar diagram  
+ 
+ 
+ 
+Rainfall data for the year 2023-2024 Season wise with bar diagram  
+ 
+ 
+ 
+2.6. List of Vulnerable Areas: 
+Sl.No Source of  
+flood Name of the Taluk 
+Name of the Firka 
+or rural /Township 
+for Urban Areas 
+Vulnerable Points 
+1 River  Cauvery Erode Corporation Erode Ward No.17 Kandhaiyan 
+Thottam-Malligai Nagar 
+2 River  Cauvery Erode Corporation Erode Ward No.7 - Vairapalayam 
+3 River  Cauvery Erode Corporation Erode Ward No.60 
+4 River Cauvery Erode Erode North Anainasuvam palayam 
+5 River Cauvery Erode Erode North Anainasuvam palayam 
+6 River Cauvery Erode  Erode North Elavamalai - Padithurai 
+7 River Cauvery Erode  Erode North Elavamalai - 
+Solamanthottam 
+8 River Cauvery Erode Erode North Elavamalai Village, 
+Sudukattudhurai 
+0
+50
+100
+150
+200
+250
+300
+350
+400
+Winter Summer South West
+Monsoon
+North East
+Monsoon
+2023
+2024
+Year Winter Summer South West 
+Monsoon 
+North East 
+Monsoon 
+2023 0.73 227.78 217.84 396.03 
+2024 16.90 176.71 261.77 329.30 

@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.streamlit/
+data/raw/*.parquet
+data/raw/*.csv
+data/inputs/uploaded_connections.csv
+.pytest_cache/

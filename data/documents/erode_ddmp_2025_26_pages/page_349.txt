@@ -1,0 +1,59 @@
+344 
+ 
+Number Town Panchayat 
+1 Very High 0 0 0 0 
+2 High 14 Perundurai - 1) SIPCOT 
+Perundurai 
+3 Kodumudi Ward No.5  2) Vadakku Theru 
+4 Ward No.9  3) Eluppu Thoppu 
+5 Kilambadi WardNo.11 4) Kombu Palayam 
+6 Vengampur Ward No.2 5) Kasipalayam 
+7 Appakudal Ward 
+No.10 
+6) Bhavani River 
+Bank 
+8 Jambai Ward No.9  7) Jambai 
+9 P.Mettupalayam Ward No.9 8) P.Mettupalayam 
+10 Athani WardNo.12 9) Odaimedu 
+11 Ammapettai Ward 
+No.10 
+10) Meenavar 
+Street  
+12 Nerinjipettai Ward No.2 11) Keel Theru 
+13 Anthiyur -B - 12)Maavilakku 
+Mariyamman Kovil 
+Street 
+14 Anthiyur -B - 13) Kannapan 
+kinatru street 
+15 Anthiyur -B - 14) Nehru Street 
+16 Medium 11 Unjalur Ward No.2 1) Unjalur 
+17 Chennasamudram Ward No.2 2) 
+Ramanathapuram 
+18 Modakkurichi Ward No.3 3) Kosalai -    
+    Keerikalkadu 
+19 WardNo.15 4) Gandhi Street - 
+Naduppalayam 
+20 Arachalur WardNo.12 5) Komarapalayam 
+Colony 
+21 WardNo.13 6) Vadapalani AD 
+Colony 
+22 Aval Poondurai Ward No.4 7) AD New Colony 
+ 
+23 
+WardNo.15 8) Pungadu 
+Thirumangalam 
+Main Street 
+24 Nambiyur Ward No.6 9) Periyar Nagar 
+25 WardNo.14 (3) 10) Rajeev Gandhi 
+Nagar 
+23 Aval Poondurai B - 11) Aval Poondurai 
+B 
+24 Low 0 0 0 0 
+Total 25 0 0 0 
+ 
+Rural  Panchayats 
+S. 
+No 
+Cate 
+gory 
+No taluk Firka Village Location 

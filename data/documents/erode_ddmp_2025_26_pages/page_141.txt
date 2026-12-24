@@ -1,0 +1,89 @@
+136 
+ 
+8 11.08.2022 Cauvery 140000  6.6 Mts 5 feet 
+9 12.08.2022 Cauvery 120000  6.6 Mts 4  feet 
+10 13.08.2022 Cauvery 85000  6.6 Mts 2 feet 
+11 14.08.2022 Cauvery 85000  6.6 Mts 2 feet 
+ 
+S.No  
+Date 
+Name 
+of the 
+river 
+Submerged 
+/Affected  
+area and 
+landmark 
+Outflow 
+(Cusecs) 
+Distance 
+covered 
+by the 
+water 
+from 
+river 
+bank to 
+inhabited 
+areas  
+Height/ 
+level of 
+the 
+water 
+from 
+the 
+river 
+bed  
+1 04.08.2022 Bhavani  
+Kuppam, 
+Keerakkarai 
+Street, Bhavani 
+B Village 
+25443 5.8 Mts 5 feet 
+2 05.08.2022 Bhavani 25500 5.8 Mts 5  feet 
+3 06.08.2022 Bhavani 15000 5.8 Mts 5 feet 
+4 07.08.2022 Bhavani     18000 5.8 Mts 5 feet 
+5 08.08.2022 Bhavani 25000 5.8 Mts 5 feet 
+6 09.08.2022 Bhavani 15000 5.8 Mts 5 feet 
+7 10.08.2022 Bhavani 15000 5.8 Mts 5 feet 
+8 11.08.2022 Bhavani 15000 5.8 Mts 5 feet 
+9 12.08.2022 Bhavani 10000 5.8 Mts 4  feet 
+10 13.08.2022 Bhavani 10000 5.8 Mts 2 feet 
+ 
+ 
+S.No  
+Date 
+Name 
+of the 
+river 
+Submerged 
+/Affected  
+area and 
+landmark 
+Outflow 
+(Cusecs) 
+Distance 
+covered 
+by the 
+water 
+from river 
+bank to 
+inhabited 
+areas  
+Height/ 
+level of 
+the 
+water 
+from the 
+river 
+bed  
+1 04.08.2022 Bhavani  
+Somasundara 
+puram, Bhavani 
+B Village 
+25443 6.1 Mts 5 feet 
+2 05.08.2022 Bhavani 25500 6.1 Mts 5  feet 
+3 06.08.2022 Bhavani 15000 6.1 Mts 5 feet 
+4 07.08.2022 Bhavani     18000 6.1 Mts 5 feet 
+5 08.08.2022 Bhavani 25000 6.1 Mts 5 feet 
+6 09.08.2022 Bhavani 15000 6.1 Mts 5 feet 
+7 10.08.2022 Bhavani 15000 6.1 Mts 5 feet 

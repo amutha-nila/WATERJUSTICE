@@ -1,0 +1,46 @@
+75 
+ 
+Bhavani  Municipality 
+S.No Category Bhavani 
+Municipality 
+Vulnerable Area 
+Ward Location 
+1 Very High 0 0 0 
+2 High 13 Ward No. 4  1) Kanthan Pattarai 
+3 2) Pumping Station Back 
+side 
+4 Ward No. 8  3) Somasundarapuram 
+5 Ward No.13  4) Palanipuram 1st Street & 
+4th Street 
+6 Ward No.20  5) Pasuveshwarar Street 
+7 Ward No. 21  6) Thanthai Periyar Street 
+8 7) Keeraikkara Street 
+9 Ward No. 22 8) Old Bus Stand 
+10 9) Makkan Street 
+11 Ward No. 25  10) Kalthozhilalar Street 
+12 Ward No.26  11) Srinivasapuram 
+13 12) Royal Theater Area 
+14 Ward No.27 13) Palakkarai Street 
+15 Medium 0 0 0 
+16 Low 0 0 0 
+Total 13 - - 
+Sathyamangalam Municipality 
+ 
+ 
+ 
+ 
+S.No Category Sathyamangalam 
+Municipality 
+ 
+Vulnerable Area 
+ 
+Ward Location 
+1 Very High 0 0 0 
+2 High 5 Ward No.19 1) Pillaiyar Kovil Street 
+3 2) Muniyappa Kovil Street 
+4 Ward No.21  3) Mathimarathurai Veethi 
+5 4) Mamarathurai Santhu 
+6 Ward No.26  5) Parisalthurai Street 
+7 Medium 0 0 0 
+8 Low 0 0 0 
+Total 5 - - 

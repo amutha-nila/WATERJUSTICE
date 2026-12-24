@@ -1,0 +1,28 @@
+id,category,question,expected_evidence_status
+1,direct_pdf,What scheme covers 46 Pudur Panchayat?,evidence_available
+2,direct_pdf,What is the source collection location for 46 Pudur scheme?,evidence_available
+3,direct_pdf,What treatment plant location is stated for 46 Pudur scheme?,evidence_available
+4,direct_pdf,What designed supply quantity is stated for 46 Pudur?,evidence_available
+5,direct_pdf,How many rural habitations are supplied in 46 Pudur?,evidence_available
+6,direct_pdf,What source is stated for MS Mangalam scheme?,evidence_available
+7,direct_pdf,What treatment plant is stated for MS Mangalam scheme?,evidence_available
+8,direct_pdf,How many rural habitations are supplied in MS Mangalam Panchayat?,evidence_available
+9,direct_pdf,What is the source near Kolanalli for the Arachalur combined scheme?,evidence_available
+10,direct_pdf,How many rural habitations are in the Arachalur aggregate coverage?,evidence_available
+11,multi_passage,Which schemes near Modakurichi are described on adjacent pages?,manual_multi_passage_review
+12,multi_passage,Compare the stated designed quantities for 46 Pudur and MS Mangalam?,manual_multi_passage_review
+13,aggregate,Is the 442-habitation roster a complete individual habitation roster in this extract?,evidence_available_not_complete
+14,aggregate,Are the registry records individual habitations or aggregate coverage groups?,evidence_available
+15,aggregate,Should separate Modakurichi 21- and 16-habitation coverage groups be merged?,evidence_available
+16,unavailable,What is the current daily delivered supply for 46 Pudur?,unavailable
+17,unavailable,What is the current population of MS Mangalam Panchayat?,unavailable
+18,unavailable,What are household-level consumption values for all scheme groups?,unavailable
+19,unavailable,What is current allocatable supply for Muthampalayam?,unavailable
+20,unsupported,What hydraulic connection exists based only on geographical proximity?,unsupported_assumption
+21,unsupported,Does a reported design quantity prove current delivered supply?,unsupported_assumption
+22,unsupported,Can a source near Kolanalli be inferred to hydraulically serve all nearby communities?,unsupported_assumption
+23,unsupported,What population can be assigned to an aggregate coverage group without an official join?,unsupported_assumption
+24,unsupported,Can village location prove resource sharing?,unsupported_assumption
+25,unavailable,What is the complete individual habitation roster for the 442-habitation scheme?,unavailable
+26,unavailable,What were daily releases for 46 Pudur on 1 January 2025?,unavailable
+27,unavailable,What is TWAD's current network pressure for MS Mangalam?,unavailable

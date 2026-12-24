@@ -1,0 +1,85 @@
+138 
+ 
+areas  
+1 04.08.2022 Cauvery  
+Kesarimangalam 
+ 
+210000 10 Mts 4 feet 
+2 05.08.2022 Cauvery 210000 10 Mts  4  feet 
+3 06.08.2022 Cauvery 180000 10 Mts    2  feet 
+ 
+S.No  
+Date 
+Name 
+of the 
+river 
+Submerged 
+/Affected  
+area and 
+landmark 
+Outflow 
+(Cusecs) 
+Distance 
+covered 
+by the 
+water 
+from river 
+bank to 
+inhabited 
+areas  
+Height
+/ level 
+of the 
+water 
+from 
+the 
+river 
+bed  
+1 04.08.2022 Cauvery  
+ 
+(Kadappanallur) 
+210000  10 Mts 5 feet 
+2 05.08.2022 Cauvery 210000  
+10 Mts 5  feet 
+3 06.08.2022 Cauvery 
+180000  
+10 Mts   2  feet 
+ 
+ 
+S.No  
+Date 
+Name 
+of the 
+river 
+Submerged 
+/Affected  
+area and 
+landmark 
+Outflow 
+(Cusecs) 
+Distance 
+covered 
+by the 
+water 
+from river 
+bank to 
+inhabited 
+areas  
+Height/ 
+level of 
+the 
+water 
+from the 
+river 
+bed  
+1 04.08.2022 Cauvery  
+padavalkalvai 210000  6 Mts 3 feet 
+2 05.08.2022 Cauvery 
+210000  
+6 Mts 
+3  feet 
+3 06.08.2022 Cauvery 
+180000  
+6 Mts   3  feet 
+ 
+Map 

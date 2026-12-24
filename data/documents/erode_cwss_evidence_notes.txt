@@ -1,0 +1,30 @@
+WATERJUSTICE SOURCE NOTES — DERIVED FROM AN OFFICIAL GOVERNMENT DOCUMENT
+
+Document: Erode District Disaster Management Plan 2025–2026.
+Issuing authority: Erode District Administration, Government of Tamil Nadu.
+Official document URL: https://cdn.s3waas.gov.in/s3bca82e41ee7b0833588399b1fcd177c7/uploads/2025/06/2025061993.pdf
+Relevant printed pages: 176–179. Corresponding PDF pages: approximately 184–187.
+Note type: project-prepared evidence summary. This text file is not the official report itself. Open the official PDF and inspect the cited pages before relying on a fact.
+
+CWSS COVERAGE GROUP: ARACHALUR / VADUGAPATTI / AVALPOON DURAI
+The report describes a Cauvery-based combined water supply scheme with Arachalur, Vadugapatti and Avalpoondurai town panchayats and an aggregate of 40 rural habitations in Modakurichi and Kodumudi unions. It identifies the source near Kolanalli and reports a designed supply quantity of 5.84 MLD. This reported scheme quantity is not a current measured supply or allocatable volume.
+Evidence location: printed page 176; PDF page 184.
+
+CWSS COVERAGE GROUP: MODAKURICHI / GANAPATHIPALAYAM — 21 RURAL HABITATIONS
+The report describes a scheme covering Modakurichi town panchayat and 21 rural habitations in Ganapathipalayam panchayat. The source is the Cauvery near Kolanalli. The report gives a designed supply quantity of 2.90 MLD. This value is scheme design context, not live available supply.
+Evidence location: printed page 177; PDF page 185.
+
+CWSS COVERAGE GROUP: MODAKURICHI / GANAPATHIPALAYAM — 16 RURAL HABITATIONS
+The report separately describes a scheme covering Modakurichi town panchayat and 16 rural habitations in Ganapathipalayam panchayat, drawing from the Cauvery near Kolanalli. The reported designed supply quantity is 0.72 MLD. Do not merge this coverage group with the separate 21-habitation scheme.
+Evidence location: printed page 178; PDF page 186.
+
+CWSS COVERAGE GROUP: 46 PUDUR VILLAGE PANCHAYAT
+The report describes the Subbarayavalasu scheme drawing Cauvery water at Parisalthurai and supplying 46 rural habitations in 46 Pudur panchayat. The reported designed supply quantity is 1.76 MLD. This is not a daily delivery measurement.
+Evidence location: printed page 179; PDF page 187.
+
+CWSS COVERAGE GROUP: MS MANGALAM VILLAGE PANCHAYAT
+The report describes a Muthampalayam-related scheme drawing Cauvery water at Samayasangili, treating it at Thottampatti, and supplying 8 rural habitations in MS Mangalam panchayat. The reported designed quantity is 0.90 MLD. This is not a daily delivery measurement.
+Evidence location: printed page 179; PDF page 187.
+
+DATA LIMITATIONS
+The source report does not provide the complete individual habitation roster for every scheme, current population for each coverage group, household consumption, daily delivered litres for each community, or a current allocatable supply time series. The named labels in the bundled registry are scheme coverage groups, not a complete habitation-level database. Scheme design quantities must not be treated as actual supply or allocation entitlement.

@@ -1,0 +1,41 @@
+396 
+ 
+5 
+Gobichettipalayam  
+Municipality 0 0 2000 2500 0 
+6 
+Sathyamangalam  
+Municipality 0 0 1650 9000 0 
+7 
+Punjai Puliyampatti   
+Municipality 0 0 900 500 0 
+ 8 Jd Health,Erode 199 200 0 380 0 
+ 9 DD Health, Erode 125 0 0 3267 0 
+Total 45033 3210 17640 71954 15.75 MT 
+ 
+TNSMART - Inventory abstract 
+All the Inventories details updated in TNSMART website and separate in the Volunme 
+S.No Inventory abstract Nos. 
+1 Gas cutters 4 
+2 Electric Drill 2 
+3 Power saw 136 
+4 Hydraulic Spreaders 0 
+5 Search light 139 
+6 Electric generator 9 
+7 Truck with aerial lift 1 
+8 Bulldozers 12 
+9 Lorry (Heavy load) 207 
+10 JCB 415 
+11 Cranes 1 
+12 Tipper lorry (Light load) 161 
+13 Recovery van 40 
+14 Lifebuoy 173 
+15 Life jackets 332 
+16 Inflatable boat (12 persons) 11 
+17 Fiber boat (12 persons) 0 
+18 Motor boats 5 
+19 Country boats 31 
+20 Tarpaulin 9 
+21 Ambulance with Oxygen support 75 
+Total 1763 
+ 
