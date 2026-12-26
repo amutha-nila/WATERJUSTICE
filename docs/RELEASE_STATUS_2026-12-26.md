@@ -10,6 +10,19 @@
 
 ## External blockers
 
+### NWDP rainfall freshness
+
+- The manual Tamil Nadu rainfall resource has verified Erode observations
+  through 2026-06-30 08:30.
+- The newer Tamil Nadu telemetry hourly rainfall resource has verified Erode
+  observations through 2026-12-21 21:00 for Bhavanisagar Dam, Kalingarayan
+  Anicut and LBP Quarters Campus.
+- Neither is live at the 2026-12-26 audit: the telemetry observations are
+  approximately five days old and no regular update cadence is established.
+- Public CKAN querying is technically feasible for periodic/failed-stale
+  ingestion, but regular periodic update behavior must be proven from repeated
+  observations rather than metadata modification alone.
+
 ### Comprehensive official-source audit
 
 See `OFFICIAL_LIVE_DATA_CONNECTIVITY_REPORT.md`.

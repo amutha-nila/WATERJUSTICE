@@ -1,5 +1,17 @@
 # Official Data Source Audit
 
+## NWDP rainfall freshness follow-up - 2026-12-26
+
+The Tamil Nadu telemetry hourly rainfall 2026-2030 resource
+`21b02519-f3d3-409d-a091-94332d848a8e` was queried through the public CKAN
+datastore. A complete District=Erode pagination scan found 1,039 records.
+The actual maximum observation timestamp was 2026-12-21 21:00; stations
+included Bhavanisagar Dam, Kalingarayan Anicut and LBP Quarters Campus.
+
+This is fresher than the manual dataset's 2026-06-30 maximum, but is stale
+relative to 2026-12-26 and must not be labeled live. Metadata modification on
+2026-12-26 is not itself evidence that observations are recent.
+
 ## 2026-12-26 comprehensive connectivity audit
 
 See [OFFICIAL_LIVE_DATA_CONNECTIVITY_REPORT.md](OFFICIAL_LIVE_DATA_CONNECTIVITY_REPORT.md).

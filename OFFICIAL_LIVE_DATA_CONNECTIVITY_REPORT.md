@@ -2,6 +2,26 @@
 
 Audit date: 2026-12-26.
 
+## 2026-12-26 NWDP freshness follow-up
+
+The Tamil Nadu telemetry hourly rainfall package was additionally verified:
+
+- https://nwdp.nwic.gov.in/en/dataset/rainfall-telemetry-hourly-tamil-nadu-sw-gw
+- Public 2026-2030 resource:
+  `21b02519-f3d3-409d-a091-94332d848a8e`
+- Resource metadata was modified 2026-12-26 00:45 UTC.
+- A full CKAN pagination scan of District=Erode records found 1,039 matching
+  records and 1,039 validated records.
+- Actual maximum observation timestamp: 2026-12-21 21:00 (not merely
+  metadata modification time).
+- Stations: Bhavanisagar Dam, Kalingarayan Anicut, LBP Quarters Campus.
+- This is newer than the manual 2025-2026 dataset's 2026-06-30 maximum, but
+  is stale relative to the 2026-12-26 audit (approximately five days old).
+- Status: **HISTORICAL/STALE** for live use; periodic ingestion is technically
+  feasible through the public CKAN API, but regular update cadence was not
+  established and metadata freshness alone is not evidence of observation
+  freshness.
+
 ## IMD
 
 - Public API portal: https://api.imd.gov.in/public/
