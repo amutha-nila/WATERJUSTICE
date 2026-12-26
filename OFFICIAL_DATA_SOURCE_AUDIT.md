@@ -1,5 +1,45 @@
 # Official Data Source Audit
 
+## CWC live integration investigation - 2026-12-26
+
+### Official URLs investigated
+
+- https://cwc.gov.in/
+- https://ffs.india-water.gov.in/
+
+### Access result
+
+The CWC official website is reachable. The official Flood Forecast service
+is also reachable and contains river/reservoir site, flood forecast and
+hydrograph-oriented application UI. Its public application bundle references
+portal backend route prefixes, but no official public API documentation,
+download contract, authentication procedure, update schedule, station
+registry, or target reservoir station identifiers for Mettur and Bhavani
+Sagar were established.
+
+The application bundle inspected during this investigation did not contain
+Mettur or Bhavani Sagar names. No CWC reservoir observation request was made
+to an unverified or undocumented backend route, because guessing routes or
+station IDs would not constitute a reliable official integration.
+
+### Reservoir status
+
+- Mettur: no official live observations retrieved.
+- Bhavani Sagar: no official live observations retrieved.
+- Third-party compilation: station metadata named `Mettur Reservoir`
+  (`0024-SRDCWC`) and `Bhavani Sagar Dam` (`0025-SRDCWC`), but those names,
+  codes and observations are from the third-party CWC-derived compilation,
+  not verified live CWC feeds.
+- State-level station identity is not independently established by the
+  third-party station file, which has no state field.
+
+### Integration status
+
+**READY/BLOCKED**, not LIVE. No official CWC live adapter was implemented
+because no verified machine-readable official reservoir interface, station
+identity contract and response schema were available. No live, synthetic or
+estimated reservoir values are claimed.
+
 ## IMD release investigation - 2026-12-26
 
 ### Official URLs investigated

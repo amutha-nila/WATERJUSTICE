@@ -35,9 +35,15 @@ live adapter is claimed and no adapter was invented. Status: **READY/BLOCKED**.
 ### CWC
 
 The official CWC site is reachable. No verified official public Mettur or
-Bhavani Sagar observations interface was established. The bundled 226 MB
-Parquet and station metadata are third-party CWC-derived compilation and are
-not represented as live CWC.
+Bhavani Sagar observations interface was established. The official Flood
+Forecast portal is reachable and has river/reservoir UI, but no documented
+public reservoir API, response contract, station registry or target reservoir
+station identifiers were established. Status: **READY/BLOCKED**.
+
+The bundled 226 MB Parquet and station metadata are third-party CWC-derived
+compilation and are not represented as live CWC. Third-party metadata names
+Mettur Reservoir and Bhavani Sagar Dam, but this is not verified official live
+station identity.
 
 ### India-WRIS
 
