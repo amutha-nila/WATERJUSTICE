@@ -34,6 +34,43 @@ class ProviderFailure(ValueError):
         self.status_code = status_code
 
 
+class OllamaCompatibleProvider:
+    """Minimal local Ollama generate client for retrieval-grounded responses."""
+
+    def __init__(self, model: str, base_url: str = "http://127.0.0.1:11434",
+                 post: Callable | None = None, timeout: float = 30, max_attempts: int = 3):
+        self.model = model
+        self.endpoint = base_url.rstrip("/") + "/api/generate"
+        self.post = post or requests.post
+        self.timeout = timeout
+        self.max_attempts = max_attempts
+
+    def generate(self, prompt: str) -> str:
+        last_error = None
+        for attempt in range(self.max_attempts):
+            try:
+                response = self.post(
+                    self.endpoint,
+                    json={"model": self.model, "prompt": prompt, "stream": False},
+                    timeout=self.timeout,
+                )
+                response.raise_for_status()
+                payload = response.json()
+                text = payload.get("response")
+                if not isinstance(text, str) or not text.strip():
+                    raise MalformedProviderResponse("Ollama response is missing text.")
+                if len(text) > 100_000:
+                    raise MalformedProviderResponse("Ollama response exceeds size limit.")
+                return text
+            except (requests.Timeout, requests.ConnectionError) as exc:
+                last_error = exc
+                if attempt + 1 < self.max_attempts:
+                    time.sleep(0.25 * (2 ** attempt))
+                    continue
+                raise
+        raise ProviderFailure("ollama_error") from last_error
+
+
 def _status_category(status_code: int | None) -> str:
     if status_code == 401:
         return "authentication_401"

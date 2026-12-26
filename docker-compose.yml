@@ -31,6 +31,20 @@ services:
     depends_on:
       api:
         condition: service_healthy
+  nwdp-worker:
+    build: .
+    command: ["python", "-m", "scripts.nwdp_ingestion_worker"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import pathlib; raise SystemExit(0 if pathlib.Path('/app/scripts/nwdp_ingestion_worker.py').exists() else 1)"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    environment:
+      WATERJUSTICE_DB: "/app/data/nwdp/waterjustice.sqlite3"
+      NWDP_POLL_INTERVAL_SECONDS: "${NWDP_POLL_INTERVAL_SECONDS:-3600}"
+    volumes:
+      - nwdp_data:/app/data/nwdp
+    restart: unless-stopped
 
 volumes:
   nwdp_data:

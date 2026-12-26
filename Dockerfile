@@ -6,6 +6,7 @@ COPY requirements.txt ./
 RUN python -m pip install --no-cache-dir -r requirements.txt \
     && useradd --create-home --uid 10001 appuser
 COPY --chown=appuser:appuser app app
+COPY --chown=appuser:appuser scripts scripts
 COPY --chown=appuser:appuser waterjustice waterjustice
 COPY --chown=appuser:appuser data data
 RUN mkdir -p /app/data/nwdp && chown -R appuser:appuser /app/data/nwdp
