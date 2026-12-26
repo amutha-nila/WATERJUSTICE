@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import os
+import math
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
@@ -9,7 +10,7 @@ from .allocation import max_min_allocation
 from .data import data_status, load_community_registry
 from .requirements import estimate_domestic_requirement
 from .retrieval import search_documents
-from .rag import grounded_retrieval_answer
+from .rag import llm_grounded_answer
 from pathlib import Path
 
 app = FastAPI(title="WATERJUSTICE API", version="0.3")
@@ -54,12 +55,24 @@ def communities():
 
 @app.post("/api/v1/requirements")
 def requirement(request: RequirementRequest):
+    if not math.isfinite(request.population) or not math.isfinite(request.lpcd):
+        raise HTTPException(status_code=422, detail="Population and LPCD must be finite.")
     return {"estimated_requirement_lpd": estimate_domestic_requirement(request.population, request.lpcd),
             "status": "estimated"}
 
 
 @app.post("/api/v1/allocations")
 def allocation(request: AllocationRequest):
+    if not request.names:
+        raise HTTPException(status_code=422, detail="At least one community is required.")
+    if any(not isinstance(name, str) or not name.strip() for name in request.names):
+        raise HTTPException(status_code=422, detail="Community names must be non-empty strings.")
+    if len(request.names) != len(request.requirements):
+        raise HTTPException(status_code=422, detail="Names and requirements must have equal length.")
+    if any(not math.isfinite(requirement) or requirement < 0 for requirement in request.requirements):
+        raise HTTPException(status_code=422, detail="Requirements must be finite and non-negative.")
+    if not math.isfinite(request.supply_lpd):
+        raise HTTPException(status_code=422, detail="Supply must be finite.")
     try:
         return max_min_allocation(request.names, request.requirements, request.supply_lpd)
     except ValueError as exc:
@@ -71,4 +84,4 @@ def evidence(query: str):
     if not query.strip():
         raise HTTPException(status_code=422, detail="Query is required.")
     folder = Path(__file__).resolve().parents[1] / "data" / "documents"
-    return grounded_retrieval_answer(folder, query)
+    return llm_grounded_answer(folder, query)

@@ -1,0 +1,48 @@
+# Release Status - 2026-12-26
+
+## Verified locally
+
+- Full pytest suite: 56 passed, 1 skipped.
+- Docker Compose configuration: valid.
+- GitHub remote connectivity and push dry-run: successful.
+- Application does not require an LLM key for startup or retrieval-only use.
+- Official-source audit was updated from live public-page checks.
+
+## External blockers
+
+### Docker
+
+Docker Compose is installed and its configuration is valid, but no Docker
+daemon or Docker Desktop executable is available to this release environment.
+The exact error is: Docker daemon pipe
+`npipe:////./pipe/dockerDesktopLinuxEngine` is unavailable.
+
+Container build/start and in-container runtime verification remain blocked in
+this environment.
+
+### IMD
+
+The public IMD and IMD Data Service portal pages are reachable. The portal
+describes account/registration and payment/request procedures for historical
+observation data. No unauthenticated, reproducible Erode-specific download
+endpoint and verified response schema were established, so no live adapter is
+claimed.
+
+### CWC
+
+The official CWC site is reachable. No verified official public Mettur or
+Bhavani Sagar observations interface was established. The bundled 226 MB
+Parquet and station metadata are third-party CWC-derived compilation and are
+not represented as live CWC.
+
+### India-WRIS
+
+The portal URL could not be retrieved by the available web transport
+(DNS/TLS/transport failure). No verified API/download/authentication/schema
+or Erode coverage was established.
+
+## Human and credential validation
+
+No real LLM API key was supplied, so live generation is not verified.
+The RAG human-review fields remain externally reviewed work and must not be
+interpreted as completed judgments.

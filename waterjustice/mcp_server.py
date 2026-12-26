@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import math
 from typing import Any
 
 try:
@@ -11,7 +12,7 @@ from .allocation import max_min_allocation
 from .data import load_community_registry
 from .requirements import estimate_domestic_requirement
 from pathlib import Path
-from .rag import grounded_retrieval_answer
+from .rag import llm_grounded_answer
 
 
 def dispatch(name: str, arguments: dict[str, Any]):
@@ -25,15 +26,41 @@ def dispatch(name: str, arguments: dict[str, Any]):
             raise ValueError("Unknown coverage_id.")
         return matches.iloc[0].to_dict()
     if name == "estimate_community_requirement":
+        population = arguments.get("population")
+        lpcd = arguments.get("lpcd")
+        if (not isinstance(population, (int, float)) or not isinstance(lpcd, (int, float))
+                or not math.isfinite(population) or not math.isfinite(lpcd)
+                or population <= 0 or lpcd <= 0):
+            raise ValueError("Population and LPCD must be finite positive numbers.")
         return {
-            "estimated_requirement_lpd": estimate_domestic_requirement(arguments["population"], arguments["lpcd"]),
+            "estimated_requirement_lpd": estimate_domestic_requirement(population, lpcd),
             "status": "estimated",
         }
     if name == "optimise_allocation_scenario":
-        return max_min_allocation(arguments["names"], arguments["requirements"], arguments["supply_lpd"])
+        names = arguments.get("names")
+        requirements = arguments.get("requirements")
+        supply = arguments.get("supply_lpd")
+        if not isinstance(names, list) or not names:
+            raise ValueError("At least one community is required.")
+        if any(not isinstance(name, str) or not name.strip() for name in names):
+            raise ValueError("Community names must be non-empty strings.")
+        if not isinstance(requirements, list) or len(names) != len(requirements):
+            raise ValueError("Names and requirements must have equal length.")
+        if any(not isinstance(value, (int, float)) or not math.isfinite(value) or value < 0
+               for value in requirements):
+            raise ValueError("Requirements must be finite and non-negative.")
+        if (not isinstance(supply, (int, float)) or not math.isfinite(supply) or supply < 0):
+            raise ValueError("Supply must be finite and non-negative.")
+        return max_min_allocation(names, requirements, supply)
     if name == "retrieve_official_evidence":
         folder = Path(__file__).resolve().parents[1] / "data" / "documents"
-        return grounded_retrieval_answer(folder, arguments["query"], arguments.get("top_k", 5))
+        query = arguments.get("query")
+        top_k = arguments.get("top_k", 5)
+        if not isinstance(query, str) or not query.strip():
+            raise ValueError("Query is required.")
+        if not isinstance(top_k, int) or isinstance(top_k, bool) or not 1 <= top_k <= 20:
+            raise ValueError("top_k must be an integer from 1 to 20.")
+        return llm_grounded_answer(folder, query, top_k)
     raise ValueError("Unknown tool.")
 
 

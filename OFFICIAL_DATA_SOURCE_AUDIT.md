@@ -1,5 +1,44 @@
 # Official Data Source Audit
 
+## Release verification (2026-12-26)
+
+The source checks below distinguish public documentation from verified
+machine-readable access. Public portal availability does not by itself establish
+that an adapter or dataset is usable.
+
+### IMD
+
+- Public rainfall and MAUSAM pages are accessible.
+- IMD's data-service portal describes registration/account login for
+  procurement of historical observations and lists the
+  `data.service@imd.gov.in` contact and station availability/cost procedures.
+- No unauthenticated, verified, Erode-specific historical observation download
+  endpoint or response schema was established during this release check.
+- Climate/free/open series may be available, but Erode relevance and the exact
+  download format require page-specific verification before adapter
+  implementation.
+- Blocker: account/data request and delivery terms; do not represent portal
+  pages or gridded/free products as a live adapter without a reproducible
+  verified download.
+
+### CWC
+
+- The official CWC website is accessible, but no stable public Erode reservoir
+  observations API or downloadable interface was verified for Mettur or Bhavani
+  Sagar during this release check.
+- The repository's 226 MB `data/raw/daily.parquet` and station metadata are a
+  third-party CWC-derived compilation, not an official live CWC API.
+- Blocker: verified official interface, station/state register, terms, schema,
+  update cadence, and Erode station authorization.
+
+### India-WRIS
+
+- The public portal URL could not be retrieved through the available web
+  transport (DNS/TLS/transport failure).
+- No verified API, stable download URL, authentication procedure, response
+  schema, or Erode coverage was established.
+- Blocker: portal accessibility and documented machine-readable interface.
+
 ## CWC-derived third-party compilation
 
 - Owner/authority: CWC observations republished by diagram-chasing.
