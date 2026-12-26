@@ -12,6 +12,11 @@
 
 ### NWDP rainfall freshness
 
+- Production telemetry ingestion persists the public Erode dataset in SQLite
+  and exposes freshness/observations through API and dashboard.
+- Real smoke ingestion stored 1,039 records. Newest observation:
+  2026-12-21 15:30 UTC (2026-12-21 21:00 Asia/Kolkata). Classified RECENT
+  under transparent thresholds (LIVE 24h, RECENT 168h), not LIVE.
 - The manual Tamil Nadu rainfall resource has verified Erode observations
   through 2026-06-30 08:30.
 - The newer Tamil Nadu telemetry hourly rainfall resource has verified Erode

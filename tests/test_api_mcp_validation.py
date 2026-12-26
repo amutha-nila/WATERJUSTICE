@@ -57,3 +57,13 @@ def test_mcp_dispatch_matches_api_allocation_core():
 def test_mcp_dispatch_rejects_invalid_allocation_inputs(arguments):
     with pytest.raises(ValueError):
         dispatch("optimise_allocation_scenario", arguments)
+
+
+def test_nwdp_freshness_and_observation_api():
+    freshness_response = client.get("/api/v1/nwdp/telemetry/freshness")
+    assert freshness_response.status_code == 200
+    payload = freshness_response.json()
+    assert payload["status"] in {"LIVE", "RECENT", "STALE", "UNAVAILABLE"}
+    observations_response = client.get("/api/v1/nwdp/telemetry/observations?limit=5")
+    assert observations_response.status_code == 200
+    assert isinstance(observations_response.json(), list)

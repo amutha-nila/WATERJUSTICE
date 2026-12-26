@@ -1,5 +1,17 @@
 # Official Data Source Audit
 
+## NWDP telemetry production ingestion - 2026-12-26
+
+The verified public Erode telemetry CKAN resource now has an SQLite-backed,
+idempotent ingestion implementation. Source-local timestamps are recorded and
+normalized to UTC. API and dashboard endpoints expose stored station
+observations and freshness.
+
+Real public smoke ingestion: 1,039 records, 11 pages, 1,039 inserted on first
+run. Newest: 2026-12-21 15:30 UTC (2026-12-21 21:00 Asia/Kolkata); lag:
+122.38 hours; status RECENT. Thresholds: LIVE <=24h, RECENT <=168h, otherwise
+STALE. These thresholds do not establish a proven recurring update cadence.
+
 ## NWDP rainfall freshness follow-up - 2026-12-26
 
 The Tamil Nadu telemetry hourly rainfall 2026-2030 resource

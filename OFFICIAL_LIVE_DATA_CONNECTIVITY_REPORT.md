@@ -4,6 +4,18 @@ Audit date: 2026-12-26.
 
 ## 2026-12-26 NWDP freshness follow-up
 
+### Production ingestion update
+
+The public telemetry dataset is persisted in SQLite at
+`data/nwdp/waterjustice.sqlite3` (Docker volume `nwdp_data`). Ingestion
+normalizes source-local Asia/Kolkata timestamps to UTC, stores retrieval time
+and provenance, and deduplicates by source/resource/station/observation.
+The API exposes freshness and observations, and the dashboard includes a
+NWDP telemetry rainfall page. A real public ingestion smoke test stored 1,039
+records; newest stored observation was 2026-12-21 15:30 UTC (2026-12-21 21:00
+Asia/Kolkata), lag 122.38 hours and status RECENT under the configured
+24-hour LIVE / 168-hour RECENT thresholds. This is not LIVE.
+
 The Tamil Nadu telemetry hourly rainfall package was additionally verified:
 
 - https://nwdp.nwic.gov.in/en/dataset/rainfall-telemetry-hourly-tamil-nadu-sw-gw

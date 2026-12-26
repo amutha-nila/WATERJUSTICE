@@ -14,6 +14,7 @@ from waterjustice.requirements import estimate_domestic_requirement
 from waterjustice.allocation import max_min_allocation
 from waterjustice.network import load_verified_connections, build_graph
 from waterjustice.retrieval import search_documents
+from waterjustice.nwdp_telemetry import freshness as nwdp_freshness, observations as nwdp_observations
 
 st.set_page_config(page_title="WATERJUSTICE", page_icon="💧", layout="wide")
 st.title("💧 WATERJUSTICE")
@@ -25,7 +26,7 @@ with st.sidebar:
     page = st.radio("Choose module", [
         "Overview", "Tamil Nadu scheme & community registry", "CWC station explorer",
         "Discharge forecasting", "Community requirement & allocation",
-        "Verified resource network", "Official evidence retrieval"
+        "Verified resource network", "NWDP telemetry rainfall", "Official evidence retrieval"
     ])
     st.divider()
     st.caption("Outputs are analytical decision support, not official water-release or allocation orders.")
@@ -198,6 +199,32 @@ elif page == "Verified resource network":
             st.info("No complete source-to-community engineering links have been imported. The graph remains empty rather than guessing connections.")
     except Exception as exc: st.error(str(exc))
     st.download_button("Download connection template", template.read_bytes(), file_name=template.name, mime="text/csv")
+
+elif page == "NWDP telemetry rainfall":
+    st.subheader("NWDP/NWIC Erode telemetry rainfall")
+    st.caption("Official public NWDP Tamil Nadu telemetry rainfall; hourly observations are kept separate from manual/daily rainfall.")
+    try:
+        status = nwdp_freshness()
+        c1, c2, c3, c4 = st.columns(4)
+        c1.metric("Freshness", status["status"])
+        c2.metric("Newest observation (UTC)", status["newest_observation"] or "Unavailable")
+        c3.metric("Lag (hours)", status["lag_hours"] if status["lag_hours"] is not None else "Unavailable")
+        c4.metric("Stored records", status["record_count"])
+        if status["status"] == "STALE":
+            st.warning("Observations are stale; do not represent as live.")
+        elif status["status"] == "UNAVAILABLE":
+            st.warning("No NWDP telemetry observations are stored.")
+        rows = nwdp_observations(limit=500)
+        if rows:
+            df = pd.DataFrame(rows)
+            show = df[["station_name", "observation_time_utc", "source_timezone", "source_observation_time", "value", "unit", "retrieval_time_utc"]]
+            st.dataframe(show, use_container_width=True, hide_index=True)
+            chart = df.rename(columns={"value": "Rainfall (mm)", "observation_time_utc": "Observation (UTC)"})
+            st.plotly_chart(px.line(chart, x="Observation (UTC)", y="Rainfall (mm)", color="station_name", title="NWDP telemetry rainfall observations"), use_container_width=True)
+        else:
+            st.info("No observations stored. Run the NWDP ingestion endpoint or script.")
+    except Exception as exc:
+        st.error(f"NWDP telemetry data unavailable: {exc}")
 
 elif page == "Official evidence retrieval":
     st.subheader("Hybrid retrieval over official water documents")

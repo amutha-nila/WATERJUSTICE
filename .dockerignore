@@ -6,3 +6,4 @@ __pycache__
 *.pyc
 data/raw/*.parquet
 data/raw/*.csv
+data/nwdp/*.sqlite3

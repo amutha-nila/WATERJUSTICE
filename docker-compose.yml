@@ -1,10 +1,13 @@
 services:
   api:
     build: .
-    ports:
-      - "18000:8000"
     environment:
       CORS_ORIGINS: "http://localhost:8501"
+      WATERJUSTICE_DB: "/app/data/nwdp/waterjustice.sqlite3"
+    volumes:
+      - nwdp_data:/app/data/nwdp
+    ports:
+      - "18000:8000"
     healthcheck:
       test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health').read()"]
       interval: 30s
@@ -12,6 +15,10 @@ services:
       retries: 3
   dashboard:
     build: .
+    environment:
+      WATERJUSTICE_DB: "/app/data/nwdp/waterjustice.sqlite3"
+    volumes:
+      - nwdp_data:/app/data/nwdp
     command: ["streamlit", "run", "app/dashboard.py", "--server.address=0.0.0.0", "--server.port=8501"]
     ports:
       - "18501:8501"
@@ -24,3 +31,6 @@ services:
     depends_on:
       api:
         condition: service_healthy
+
+volumes:
+  nwdp_data:

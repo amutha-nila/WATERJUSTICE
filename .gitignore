@@ -5,4 +5,5 @@ __pycache__/
 data/raw/*.parquet
 data/raw/*.csv
 data/inputs/uploaded_connections.csv
+data/nwdp/*.sqlite3
 .pytest_cache/

@@ -12,6 +12,7 @@ from .requirements import estimate_domestic_requirement
 from .retrieval import search_documents
 from .rag import llm_grounded_answer
 from pathlib import Path
+from .nwdp_telemetry import freshness, ingest, observations
 
 app = FastAPI(title="WATERJUSTICE API", version="0.3")
 app.add_middleware(
@@ -85,3 +86,23 @@ def evidence(query: str):
         raise HTTPException(status_code=422, detail="Query is required.")
     folder = Path(__file__).resolve().parents[1] / "data" / "documents"
     return llm_grounded_answer(folder, query)
+
+
+@app.get("/api/v1/nwdp/telemetry/freshness")
+def nwdp_freshness():
+    return freshness()
+
+
+@app.get("/api/v1/nwdp/telemetry/observations")
+def nwdp_observations(station: str | None = None, limit: int = 100):
+    if limit < 1 or limit > 1000:
+        raise HTTPException(status_code=422, detail="limit must be from 1 to 1000.")
+    return observations(station=station, limit=limit)
+
+
+@app.post("/api/v1/nwdp/telemetry/ingest")
+def nwdp_ingest():
+    try:
+        return ingest()
+    except Exception as exc:
+        raise HTTPException(status_code=502, detail=f"NWDP ingestion failed: {exc}") from exc
