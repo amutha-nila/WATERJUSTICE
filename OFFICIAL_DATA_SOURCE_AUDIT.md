@@ -1,5 +1,42 @@
 # Official Data Source Audit
 
+## IMD release investigation - 2026-12-26
+
+### Official URLs investigated
+
+- https://mausam.imd.gov.in/
+- https://mausam.imd.gov.in/responsive/rainfallinformation.php
+- https://dsp.imdpune.gov.in/
+- https://dsp.imdpune.gov.in/home_freedataaccess.php
+- https://dsp.imdpune.gov.in/home_ogd_rainfall.php
+
+### Access result
+
+The IMD Data Service Portal describes account registration/login and a
+manual/account-based process for procurement of historical observations.
+The "Free Data Access" rainfall page contains All India monthly and seasonal
+rainfall series and an official regional selector; the verified response
+examined in this environment is aggregate regional rainfall (for example
+Peninsular India), not station observations identifiable as Erode.
+
+No stable, documented, unauthenticated Erode-specific observation endpoint,
+station list, machine-readable response schema, timestamp/unit contract, or
+automated download interface was verified. The portal's historical
+observation data request procedure requires registration and may involve
+payment/approval.
+
+### Integration status
+
+**READY/BLOCKED**, not LIVE. No IMD adapter or synthetic/assumed rainfall
+records were added because the available verified interface cannot establish
+Erode-relevant observations. A future adapter should only be implemented after
+the official interface, station identifiers/geographic metadata, timestamp,
+timezone, units, response format, update frequency, terms and authentication
+are documented and tested.
+
+No real rainfall observations were retrieved by an official Erode-specific
+interface. No live-source success or live Erode coverage is claimed.
+
 ## Release verification (2026-12-26)
 
 The source checks below distinguish public documentation from verified

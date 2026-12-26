@@ -24,9 +24,13 @@ this environment.
 
 The public IMD and IMD Data Service portal pages are reachable. The portal
 describes account/registration and payment/request procedures for historical
-observation data. No unauthenticated, reproducible Erode-specific download
-endpoint and verified response schema were established, so no live adapter is
-claimed.
+observation data. The official free rainfall page provides All India/regional
+monthly and seasonal rainfall; the verified regional response is aggregate,
+not identifiable Erode station observation data.
+
+No unauthenticated, reproducible Erode-specific download endpoint, station
+list/geographic metadata, or verified response schema was established, so no
+live adapter is claimed and no adapter was invented. Status: **READY/BLOCKED**.
 
 ### CWC
 
