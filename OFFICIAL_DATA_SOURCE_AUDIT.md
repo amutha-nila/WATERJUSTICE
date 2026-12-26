@@ -1,5 +1,22 @@
 # Official Data Source Audit
 
+## IMD API access audit - 2026-12-26
+
+Official API documentation is public at
+https://api.imd.gov.in/public/api_reference.html. The official account portal
+states government organization registrations require an official email ending
+in approved government/institution domains and a CAPTCHA.
+
+Unauthenticated probes for documented `/api/v1/district_rainfall`,
+`/api/v1/current_wx`, `/api/v1/cityforecast` and
+`/api/v1/cityforecast_mapping` endpoints returned HTTP 401. The project has
+not obtained an account/API credential and cannot establish a public or
+Erode-specific API access method.
+
+No real Erode IMD observations were retrieved. A credential-ready IMD client,
+SQLite schema, validation/freshness module, API status/observation endpoints
+and dashboard blocked status are included. Mock tests do not prove live access.
+
 ## NWDP telemetry production ingestion - 2026-12-26
 
 The verified public Erode telemetry CKAN resource now has an SQLite-backed,

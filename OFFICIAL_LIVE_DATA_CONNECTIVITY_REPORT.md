@@ -36,6 +36,16 @@ The Tamil Nadu telemetry hourly rainfall package was additionally verified:
 
 ## IMD
 
+### 2026-12-26 API access follow-up
+
+Official API documentation is public, while the account registration page
+requires an approved government/institution email domain and CAPTCHA.
+Unauthenticated probes of documented district-rainfall, current-weather,
+cityforecast and cityforecast-mapping paths returned HTTP 401.
+No public Erode station/district identity or real observation was established.
+A credential-ready client/schema/API/dashboard status was added; no credentials
+or observations are bundled and live access is not claimed.
+
 - Public API portal: https://api.imd.gov.in/public/
 - Public API reference: https://api.imd.gov.in/public/api_reference.html
 - MAUSAM: https://mausam.imd.gov.in/

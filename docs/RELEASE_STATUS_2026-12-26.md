@@ -10,6 +10,16 @@
 
 ## External blockers
 
+### IMD official API
+
+- Official API reference is public, but documented unauthenticated
+  district-rainfall/current-weather/city/city-mapping requests returned 401.
+- Official account registration requires an approved official-email domain and
+  CAPTCHA; exact API-key/bearer/IP approval requirements must be confirmed
+  after registration.
+- No real Erode IMD observation was retrieved. Credential-ready code and mocks
+  exist; status is BLOCKED/UNAVAILABLE, not LIVE.
+
 ### NWDP rainfall freshness
 
 - Production telemetry ingestion persists the public Erode dataset in SQLite

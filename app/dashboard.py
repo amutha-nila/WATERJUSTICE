@@ -15,6 +15,7 @@ from waterjustice.allocation import max_min_allocation
 from waterjustice.network import load_verified_connections, build_graph
 from waterjustice.retrieval import search_documents
 from waterjustice.nwdp_telemetry import freshness as nwdp_freshness, observations as nwdp_observations
+from waterjustice.imd import status as imd_status, observations as imd_observations
 
 st.set_page_config(page_title="WATERJUSTICE", page_icon="💧", layout="wide")
 st.title("💧 WATERJUSTICE")
@@ -26,7 +27,8 @@ with st.sidebar:
     page = st.radio("Choose module", [
         "Overview", "Tamil Nadu scheme & community registry", "CWC station explorer",
         "Discharge forecasting", "Community requirement & allocation",
-        "Verified resource network", "NWDP telemetry rainfall", "Official evidence retrieval"
+        "Verified resource network", "NWDP telemetry rainfall", "IMD official API",
+        "Official evidence retrieval"
     ])
     st.divider()
     st.caption("Outputs are analytical decision support, not official water-release or allocation orders.")
@@ -225,6 +227,25 @@ elif page == "NWDP telemetry rainfall":
             st.info("No observations stored. Run the NWDP ingestion endpoint or script.")
     except Exception as exc:
         st.error(f"NWDP telemetry data unavailable: {exc}")
+
+elif page == "IMD official API":
+    st.subheader("IMD official API")
+    st.caption("Official IMD API access is separate from NWDP telemetry rainfall.")
+    try:
+        status = imd_status()
+        c1,c2,c3 = st.columns(3)
+        c1.metric("Access", status["access_status"])
+        c2.metric("Data status", status["status"])
+        c3.metric("Stored observations", status["record_count"])
+        if status["access_status"] == "BLOCKED":
+            st.warning("IMD API credentials/access are unavailable. Official API probes returned HTTP 401; no live or mock observations are displayed.")
+        rows = imd_observations(limit=500)
+        if rows:
+            st.dataframe(pd.DataFrame(rows), use_container_width=True, hide_index=True)
+        else:
+            st.info("No verified IMD observations are stored.")
+    except Exception as exc:
+        st.error(f"IMD status unavailable: {exc}")
 
 elif page == "Official evidence retrieval":
     st.subheader("Hybrid retrieval over official water documents")
