@@ -1,5 +1,26 @@
 # Official Data Source Audit
 
+## 2026-12-26 comprehensive connectivity audit
+
+See [OFFICIAL_LIVE_DATA_CONNECTIVITY_REPORT.md](OFFICIAL_LIVE_DATA_CONNECTIVITY_REPORT.md).
+
+Verified public NWDP/NWIC connectivity:
+
+- Tamil Nadu manual daily rainfall CKAN datastore resource
+  `973b5220-5327-4a90-a276-2ce0904f5674` is public and retrievable.
+- District=Erode returns 15,683 records in the 2025-2026 resource.
+- Verified latest records extend to 2026-06-30 08:30.
+- This is periodic/historical data and was stale as of 2026-12-26; it must not
+  be displayed as live.
+
+IMD public API probes for documented endpoints returned HTTP 401 without
+credentials/access; no Erode observations or live status is claimed.
+
+CWC NWDP reservoir resources inspected cover Odisha and Madhya Pradesh, not
+verified Tamil Nadu/Mettur/Bhavani Sagar coverage. CWC RSMS public dashboard
+was reachable but usable target reservoir observations/API/download options
+were not established.
+
 ## CWC live integration investigation - 2026-12-26
 
 ### Official URLs investigated

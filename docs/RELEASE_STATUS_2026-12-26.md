@@ -10,6 +10,20 @@
 
 ## External blockers
 
+### Comprehensive official-source audit
+
+See `OFFICIAL_LIVE_DATA_CONNECTIVITY_REPORT.md`.
+
+- NWDP/NWIC public Tamil Nadu rainfall datastore is usable and Erode records
+  were retrieved, but the latest verified observations were 2026-06-30 08:30
+  and are therefore historical/stale, not live.
+- IMD public API probes for documented endpoints returned HTTP 401; account,
+  API/application or IP access requirements remain external dependencies.
+- CWC NWDP reservoir resources inspected cover Odisha and Madhya Pradesh, not
+  verified Mettur/Bhavani Sagar Tamil Nadu coverage.
+- CWC RSMS public dashboard reached its application shell, but supported
+  target-reservoir observations/download/API access was not established.
+
 ### Docker
 
 Docker Compose is installed and its configuration is valid, but no Docker
