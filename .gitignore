@@ -11,3 +11,6 @@ if (!(Test-Path .gitignore)) { New-Item .gitignore -ItemType File | Out-Null }
 if (!(Select-String -Path .gitignore -Pattern '^WATERJUSTICE_release\.zip$' -Quiet)) {
     Add-Content .gitignore "`nWATERJUSTICE_release.zip"
 }
+/WATERJUSTICE_release.zip
+
+/WATERJUSTICE_release.zip
