@@ -71,6 +71,12 @@ def connect(db_path: str | Path | None = None) -> sqlite3.Connection:
         );
         """
     )
+    run_columns = {row["name"] for row in conn.execute("PRAGMA table_info(nwdp_ingestion_runs)")}
+    if "records_rejected" not in run_columns:
+        conn.execute("ALTER TABLE nwdp_ingestion_runs ADD COLUMN records_rejected INTEGER NOT NULL DEFAULT 0")
+    if "records_duplicate" not in run_columns:
+        conn.execute("ALTER TABLE nwdp_ingestion_runs ADD COLUMN records_duplicate INTEGER NOT NULL DEFAULT 0")
+    conn.commit()
     return conn
 
 
@@ -187,7 +193,7 @@ def ingest(
     )
     run_id = cur.lastrowid
     conn.commit()
-    pages = seen = inserted = 0
+    pages = seen = inserted = rejected = duplicates = 0
     try:
         offset = 0
         while True:
@@ -198,10 +204,21 @@ def ingest(
                 break
             for record in records:
                 seen += 1
-                normalized = normalize_record(record)
+                try:
+                    normalized = normalize_record(record)
+                except NWDPError:
+                    rejected += 1
+                    continue
                 observation = normalized["observation_time_utc"]
                 dedup = identity(SOURCE_ID, resource_id, normalized["station_id"], observation)
                 retrieval = utc_iso(datetime.now(timezone.utc))
+                exists = conn.execute(
+                    "SELECT 1 FROM nwdp_telemetry_observations WHERE identity=?",
+                    (dedup,),
+                ).fetchone()
+                if exists:
+                    duplicates += 1
+                    continue
                 result = conn.execute(
                     """
                     INSERT OR IGNORE INTO nwdp_telemetry_observations
@@ -220,17 +237,23 @@ def ingest(
             if offset >= total:
                 break
         conn.execute(
-            "UPDATE nwdp_ingestion_runs SET completed_at_utc=?, status='SUCCESS', pages=?, records_seen=?, records_inserted=? WHERE id=?",
-            (utc_iso(datetime.now(timezone.utc)), pages, seen, inserted, run_id),
+            "UPDATE nwdp_ingestion_runs SET completed_at_utc=?, status='SUCCESS', pages=?, records_seen=?, records_inserted=?, records_rejected=?, records_duplicate=? WHERE id=?",
+            (utc_iso(datetime.now(timezone.utc)), pages, seen, inserted, rejected, duplicates, run_id),
         )
         conn.commit()
         result = freshness(db_path)
-        result.update({"records_seen": seen, "records_inserted": inserted, "pages": pages})
+        result.update({
+            "records_seen": seen,
+            "records_inserted": inserted,
+            "records_rejected": rejected,
+            "records_duplicate": duplicates,
+            "pages": pages,
+        })
         return result
     except Exception as exc:
         conn.execute(
-            "UPDATE nwdp_ingestion_runs SET completed_at_utc=?, status='FAILED', pages=?, records_seen=?, records_inserted=?, error=? WHERE id=?",
-            (utc_iso(datetime.now(timezone.utc)), pages, seen, inserted, str(exc), run_id),
+            "UPDATE nwdp_ingestion_runs SET completed_at_utc=?, status='FAILED', pages=?, records_seen=?, records_inserted=?, records_rejected=?, records_duplicate=?, error=? WHERE id=?",
+            (utc_iso(datetime.now(timezone.utc)), pages, seen, inserted, rejected, duplicates, str(exc), run_id),
         )
         conn.commit()
         raise NWDPError(str(exc)) from exc
